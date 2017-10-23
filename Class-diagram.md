@@ -1,1 +1,1 @@
-![class diagram](http://yuml.me/diagram/plain/class/[Member|name;gender;photo;address;birthdate;experience;motivation], [Tour|theme;date]<*-1..*>[Member], [Review|comment;rating]<*-1>[Member], [Review]<*-1>[Tour], [Equipment|name;type]<*->[Member])
+[![class diagram](http://yuml.me/5ccdef7a)](http://yuml.me/edit/5ccdef7a)
