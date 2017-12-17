@@ -1,0 +1,1 @@
+![simplified class diagram](http://yuml.me/da6f290b.png)
