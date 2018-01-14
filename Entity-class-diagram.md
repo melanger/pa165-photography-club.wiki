@@ -1,1 +1,1 @@
-[![class diagram](http://yuml.me/3840e4fc.png)](http://yuml.me/edit/3840e4fc)
+[![class diagram](http://yuml.me/2dd15aeb.png)](http://yuml.me/edit/2dd15aeb)
